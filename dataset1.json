@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from a full S3 URI (e.g., 's3://my-bucket-name/path/to/object') and extract just the bucket name",
+    "format": "regex"
+  },
+  {
+    "task": "Generate a JSON policy document for an AWS IAM role that allows read-only access to a specific S3 bucket",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that validates whether a given string is a valid AWS EC2 instance ID format (e.g., 'i-0123456789abcdef0')",
+    "format": "python"
+  }
+]
