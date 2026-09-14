@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Parse an AWS CloudWatch log entry and extract the timestamp, log level, and message using a regex pattern",
+    "format": "regex",
+    "solution_criteria": "The regex should correctly capture timestamp (ISO 8601 format), log level (INFO, ERROR, WARNING, DEBUG), and message content from standard CloudWatch logs like '2024-01-15T10:30:45Z [ERROR] Database connection failed'"
+  },
+  {
+    "task": "Write a Python function that validates an AWS S3 bucket name according to AWS naming rules (3-63 characters, lowercase letters, numbers, hyphens only, no consecutive hyphens, must start and end with letter or number)",
+    "format": "python",
+    "solution_criteria": "The function should return True for valid bucket names and False for invalid ones. It should handle edge cases like empty strings, names with uppercase letters, consecutive hyphens, and names starting/ending with hyphens"
+  },
+  {
+    "task": "Create a JSON configuration object for an AWS Lambda function that specifies runtime, memory, timeout, and environment variables for a Node.js image processing application",
+    "format": "json",
+    "solution_criteria": "The JSON should include valid Lambda configuration keys (Runtime: nodejs18.x, MemorySize: integer between 128-10240, Timeout: positive integer in seconds, Environment with Variables object) and realistic values for an image processing workload"
+  }
+]
